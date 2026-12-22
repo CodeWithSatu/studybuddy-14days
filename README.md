@@ -1,4 +1,4 @@
-# 🤖 StudyBuddy – AI & Machine Learning Learning Assistant
+# 🤖 StudyBuddy – AI & Machine Learning Study Companion
 
 StudyBuddy is an AI-powered learning assistant designed to help students understand Artificial Intelligence and Machine Learning concepts in a simple and interactive way. It will help learners explore topics such as Python for AI, machine learning algorithms, deep learning, neural networks, Generative AI and Large Language Models.
 
