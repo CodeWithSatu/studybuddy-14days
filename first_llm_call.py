@@ -4,16 +4,24 @@ from langchain_groq import ChatGroq
 
 load_dotenv()
 
-llm = ChatGroq(
-    model="openai/gpt-oss-20b",
-    temperature=0,
-    max_tokens=1500
-)
+question = "Explain what an LLM is using a creative analogy."
 
-reply = llm.invoke([
-    ("system", "You are a friendly teacher."),
-    ("human", "Explain what an LLM is using a creative analogy in 3 short lines.")
-])
+for temp in [0, 1]:
+    llm = ChatGroq(
+        model="openai/gpt-oss-20b",
+        temperature=temp,
+        max_tokens=3000,
+        reasoning_format="hidden"
+    )
 
-print("Response:", repr(reply.content))
-print("Finish reason:", reply.response_metadata.get("finish_reason"))
+    print(f"\n{'='*55}")
+    print(f"TEMPERATURE: {temp}")
+    print("="*55)
+
+    reply = llm.invoke([
+        ("system", "You are a friendly teacher. Answer in exactly 3 short lines."),
+        ("human", question)
+    ])
+
+    print(reply.content)
+    print("Finish reason:", reply.response_metadata.get("finish_reason"))
