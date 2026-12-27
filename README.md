@@ -17,12 +17,12 @@ Throughout this 14-day AI Agent Challenge by Indian Data Club, I will gradually 
 ## 📅 14-Day Challenge Progress
 
 - [x] Day 01 – Introduction to AI Agents
-- [ ] Day 02
-- [ ] Day 03
-- [ ] Day 04
-- [ ] Day 05
-- [ ] Day 06
-- [ ] Day 07
+- [x] Day 02
+- [x] Day 03
+- [x] Day 04
+- [x] Day 05
+- [x] Day 06
+- [x] Day 07
 - [ ] Day 08
 - [ ] Day 09
 - [ ] Day 10
