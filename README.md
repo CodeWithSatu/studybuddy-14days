@@ -1,5 +1,7 @@
 # 🤖 StudyBuddy – AI & Machine Learning Study Companion
+## 📸 StudyBuddy – App Preview
 
+![StudyBuddy App](screenshots/studybuddy-v0.1.png)
 StudyBuddy is an AI-powered learning assistant designed to help students understand Artificial Intelligence and Machine Learning concepts in a simple and interactive way. It will help learners explore topics such as Python for AI, machine learning algorithms, deep learning, neural networks, Generative AI and Large Language Models.
 
 Throughout this 14-day AI Agent Challenge by Indian Data Club, I will gradually develop StudyBuddy by integrating AI agent concepts, tools, memory and knowledge retrieval capabilities to create a helpful and intelligent study companion.

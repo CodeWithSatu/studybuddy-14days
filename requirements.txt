@@ -3,3 +3,4 @@ langchain-core
 langchain-groq
 langchain-ollama
 python-dotenv
+streamlit==1.69.0
