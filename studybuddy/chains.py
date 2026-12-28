@@ -63,3 +63,16 @@ def make_quiz(topic):
             raise ValueError("Invalid correct answer index!")
 
     return result
+# Step 5: Summarise uploaded study notes
+summarise_prompt = ChatPromptTemplate.from_template(
+    """
+    You are a helpful AI tutor.
+    Summarise the following study material in simple language.
+    Include the most important concepts as clear bullet points.
+
+    Study material:
+    {text}
+    """
+)
+
+summarise_chain = summarise_prompt | llm | StrOutputParser()
