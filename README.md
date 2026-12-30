@@ -23,9 +23,9 @@ Throughout this 14-day AI Agent Challenge by Indian Data Club, I will gradually 
 - [x] Day 05
 - [x] Day 06
 - [x] Day 07
-- [ ] Day 08
-- [ ] Day 09
-- [ ] Day 10
+- [x] Day 08
+- [x] Day 09
+- [x] Day 10
 - [ ] Day 11
 - [ ] Day 12
 - [ ] Day 13
