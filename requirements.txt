@@ -4,3 +4,8 @@ langchain-groq
 langchain-ollama
 python-dotenv
 streamlit==1.69.0
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+numpy
+langchain-chroma
